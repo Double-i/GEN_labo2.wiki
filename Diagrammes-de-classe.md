@@ -16,3 +16,11 @@ Généralisation dans une classe Money...
 # Diagramme 4
 Ajout de expresion et bank dans le but de pouvoir faire des addtion de monaies
 ![alt text](./diag4.png)
+
+# Diagramme 5
+Ajout de l'opération addition
+![alt text](./diag5.png)
+
+# Diagramme 6
+Final
+![alt text](./diag6.png)
