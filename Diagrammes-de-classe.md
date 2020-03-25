@@ -11,3 +11,8 @@ Après Francly speaking, nous avons créer une classe Franc, très insipré de D
 # Diagramme 3
 Généralisation dans une classe Money...
 ![alt text](./diag3.png)
+
+
+# Diagramme 4
+Ajout de expresion et bank dans le but de pouvoir faire des addtion de monaies
+![alt text](./diag4.png)
