@@ -6,3 +6,8 @@ Voici la premier version de la classe Dollar après le chapitre privacy
 # Diagramme 2
 Après Francly speaking, nous avons créer une classe Franc, très insipré de Dollar...
 ![alt text](./diag2.png)
+
+
+# Diagramme 3
+Généralisation dans une classe Money...
+![alt text](./diag3.png)
